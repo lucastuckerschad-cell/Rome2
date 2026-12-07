@@ -25,6 +25,7 @@
 @media(max-width:620px){.day-card{grid-template-columns:1fr;gap:10px}.day-date{display:block}.day-image{grid-column:1;grid-row:auto}.timeline li{overflow-wrap:anywhere}}
 .food .gelato-h{margin-top:16px}
 .food .look-note{margin:0 0 8px;font-size:.88rem;font-style:italic;color:var(--muted)}
+.phrases{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px}.phrases li{background:rgba(255,253,248,.9);border:1px solid var(--line);border-radius:6px;padding:12px 14px}.phrases .it{display:block;font-weight:700;font-size:1.12rem;color:var(--ink)}.phrases .say{display:block;font-style:italic;color:var(--terra);font-size:.95rem;margin:2px 0}.phrases .en{display:block;color:var(--muted);font-size:.95rem}.back-top{margin:14px 0 30px}.daylink.phrase-link{background:var(--terra);border-color:var(--terra);color:#fff;font-weight:600}#phrases{scroll-margin-top:12px}
 </style>
 </head>
 <body>
@@ -36,7 +37,7 @@
     <section class="hero" aria-labelledby="title">
       <div class="hero-copy">
         <nav class="trip-tools top-dates" aria-label="Jump to a day">
-        <a class="daylink" href="#dec-27">Sunday, Dec 27</a><a class="daylink" href="#dec-28">Monday, Dec 28</a><a class="daylink" href="#dec-29">Tuesday, Dec 29</a><a class="daylink" href="#dec-30">Wednesday, Dec 30</a><a class="daylink" href="#dec-31">Thursday, Dec 31</a><a class="daylink" href="#jan-1">Friday, Jan 1</a><a class="daylink" href="#jan-2">Saturday, Jan 2</a>
+        <a class="daylink" href="#dec-27">Sunday, Dec 27</a><a class="daylink" href="#dec-28">Monday, Dec 28</a><a class="daylink" href="#dec-29">Tuesday, Dec 29</a><a class="daylink" href="#dec-30">Wednesday, Dec 30</a><a class="daylink" href="#dec-31">Thursday, Dec 31</a><a class="daylink" href="#jan-1">Friday, Jan 1</a><a class="daylink" href="#jan-2">Saturday, Jan 2</a><a class="daylink phrase-link" href="#phrases">Italian phrases</a>
       </nav>
         <div class="eyebrow">Amy and Lucas in the Eternal City</div>
         <h1 id="title">Rome</h1>
@@ -186,6 +187,11 @@
     
 
     <p class="art-credit">Art and location images are linked to their Wikimedia Commons source pages. Opening hours and ticket rules are linked to the relevant official site; confirm date-specific details before booking. This is a working itinerary, not a reservation.</p>
+    <section id="phrases">
+      <div class="section-head"><div><div class="eyebrow">Say it like a Roman</div><h2>Italian phrases</h2></div></div>
+      <ol class="phrases"><li><span class="it">Buongiorno · Buonasera · Arrivederci</span><span class="say">bwohn-JOR-noh · bwoh-nah-SEH-rah · ah-ree-veh-DEHR-chee</span><span class="en">Good morning · Good evening · Goodbye</span></li><li><span class="it">Per favore</span><span class="say">pehr fah-VOH-reh</span><span class="en">Please</span></li><li><span class="it">Grazie mille</span><span class="say">GRAHT-see-eh MEE-leh</span><span class="en">Thank you very much</span></li><li><span class="it">Scusi</span><span class="say">SKOO-zee</span><span class="en">Excuse me (to get attention or to get past)</span></li><li><span class="it">Parla inglese?</span><span class="say">PAR-lah een-GLEH-zeh</span><span class="en">Do you speak English?</span></li><li><span class="it">Un tavolo per due, per favore</span><span class="say">oon TAH-voh-loh pehr DOO-eh</span><span class="en">A table for two, please</span></li><li><span class="it">Vorrei…</span><span class="say">voh-RAY</span><span class="en">I would like… (point and add the item)</span></li><li><span class="it">Il conto, per favore</span><span class="say">eel KOHN-toh pehr fah-VOH-reh</span><span class="en">The check, please</span></li><li><span class="it">Quanto costa?</span><span class="say">KWAHN-toh KOH-stah</span><span class="en">How much is it?</span></li><li><span class="it">Dov’è il bagno?</span><span class="say">doh-VEH eel BAHN-yoh</span><span class="en">Where is the restroom?</span></li><li><span class="it">Coppetta o cono?</span><span class="say">kohp-PET-tah oh KOH-noh</span><span class="en">Cup or cone? (what you’ll be asked at gelato)</span></li><li><span class="it">Mi può chiamare un taxi?</span><span class="say">mee PWOH kyah-MAH-reh oon TAHK-see</span><span class="en">Could you call me a taxi?</span></li></ol>
+      <p class="back-top"><a href="#top">↑ Back to the dates</a></p>
+    </section>
   </main>
   <footer class="wrap footer"><span>Rome in Stone · Amy &amp; Lucas</span><span>December 27, 2026 — January 2, 2027</span><a href="#top">Back to the top</a></footer>
   <script>
